@@ -1,39 +1,20 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>FCF Intelligence · 2 design proposals</title>
-<style>
-*{box-sizing:border-box}body{margin:0;font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:#202020;background:#f7f7f5;padding:48px 24px 80px}
-main{max-width:1180px;margin:0 auto}h1{font:400 34px/1.2 Georgia,serif;margin:0 0 8px}.l{color:#5b5750;max-width:48rem;margin:0 0 28px}
-nav{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 28px;position:sticky;top:0;background:#f7f7f5;padding:10px 0;z-index:2}
-nav a{padding:9px 16px;border-radius:8px;border:1px solid #cfcfca;text-decoration:none;color:inherit;font-weight:600;font-size:14px;background:#fff}
-nav a:focus-visible{outline:2px solid #093600;outline-offset:2px}
-section{margin:0 0 56px}h2{font:400 24px/1.3 Georgia,serif;margin:0 0 4px}.d{color:#5b5750;margin:0 0 16px;max-width:48rem}
-.sw{display:flex;gap:8px;margin:0 0 16px}.sw i{width:30px;height:30px;border-radius:50%;border:1px solid rgba(0,0,0,.15)}
-figure{margin:0 0 20px}figcaption{font-size:13px;color:#5b5750;margin:0 0 6px}
-img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid #d8d8d3;box-shadow:0 1px 2px rgba(0,0,0,.06)}
-.n{font-size:14px;color:#5b5750;max-width:48rem;margin:0 0 12px}.n b{color:#202020}
-</style></head><body><main>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FCF Intelligence · 2 design proposals</title>
+<style>body{margin:0;background:#FBF8F0;color:#202020;font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:0 auto;padding:32px 20px 80px}h1{font:600 30px Georgia,serif;margin:0 0 8px}h2{font:600 24px Georgia,serif;margin:56px 0 4px}.l,.d,.n{max-width:70ch;color:#4a4a4a}nav{display:flex;gap:16px;margin:16px 0}a{color:#093600}figure{margin:20px 0}figcaption{font-size:13px;color:#555;margin-bottom:6px}img{width:100%;border:1px solid #DDD6C6;border-radius:12px;display:block}</style></head><body><main>
 <h1>FCF Intelligence · 2 design proposals</h1>
-<p class="l">Same real app, same pages and same information, redesigned twice with different layouts: a wide working board, and a calm icon rail with a single reading column. Both share the same structural changes (outline icons, labelled steps, summary-first result, collapsed full report, summary-first Connect sources, stage list while the diagnostic runs). Screenshots of the app running with fictitious data from the local simulator. Reference only, nothing here is the product.</p>
-<nav><a href="#p0">Baseline</a><a href="#p1">1 · Board</a><a href="#p2">2 · Rail &amp; Document</a></nav>
-
-<section id="p0"><h2>Baseline</h2><p class="d">The app without any theme, but with the shared structural changes, so the two designs can be compared against it.</p>
-<figure><figcaption>Connect sources</figcaption><img src="img/off-sources.png" alt="Current app, Connect sources" loading="lazy"></figure>
-<figure><figcaption>Result</figcaption><img src="img/off-result.png" alt="Current app, Result" loading="lazy"></figure></section>
-
-<section id="p1"><h2>1 · Board</h2><p class="d">A working dashboard. A wide side panel, a status band, three key-figure tiles in one row, fixes and limits side by side, a two-column full report, and Connect sources as a board with a pinned "needs you now" column.</p>
-<div class="sw"><i style="background:#F7F5F0"></i><i style="background:#F4F2EC"></i><i style="background:#EFE9DC"></i><i style="background:#093600"></i></div>
-<figure><figcaption>Connect sources</figcaption><img src="img/b-sources.png" alt="Proposal 1, Connect sources" loading="lazy"></figure>
-<figure><figcaption>Result</figcaption><img src="img/b-result.png" alt="Proposal 1, Result" loading="lazy"></figure>
-<figure><figcaption>Result, full page: summary first, full report collapsed</figcaption><img src="img/b-result-full.png" alt="Proposal 1, Result full page" loading="lazy"></figure>
-<figure><figcaption>Diagnostic running</figcaption><img src="img/b-processing.png" alt="Proposal 1, Diagnostic running" loading="lazy"></figure></section>
-<section id="p2"><h2>2 · Rail &amp; Document</h2><p class="d">A calm reading flow. The side panel shrinks to an icon rail that opens on hover or focus, and the page is one centred column with hairlines instead of boxes: key figures as ledger rows, numbered fixes, and a vertical timeline while the diagnostic runs.</p>
-<div class="sw"><i style="background:#FFFFFF"></i><i style="background:#F1ECDF"></i><i style="background:#E8EFE6"></i><i style="background:#093600"></i></div>
-<figure><figcaption>Connect sources</figcaption><img src="img/c-sources.png" alt="Proposal 2, Connect sources" loading="lazy"></figure>
-<figure><figcaption>Result</figcaption><img src="img/c-result.png" alt="Proposal 2, Result" loading="lazy"></figure>
-<figure><figcaption>Result, full page: summary first, full report collapsed</figcaption><img src="img/c-result-full.png" alt="Proposal 2, Result full page" loading="lazy"></figure>
-<figure><figcaption>Diagnostic running</figcaption><img src="img/c-processing.png" alt="Proposal 2, Diagnostic running" loading="lazy"></figure></section>
-
-<p class="n"><b>Checked.</b> In Chrome on a Mac, on Connect sources, Result (eligible and not eligible) and Diagnostic running, in both proposals: no sideways scrolling at 1440 and 390 pixels wide, the mobile menu opens, and every tab stop in the pages checked shows a visible focus ring. Type checks and the existing component and copy tests pass (127 tests). Figures are shown exactly as the simulator sends them; where the data has no value (for example who owns a fix, or a comparison per figure) nothing is invented and it is left out.</p>
-<p class="n"><b>Not checked.</b> Text contrast with a tool for these two designs, other browsers, real phones and tablets, widths between 390 and 1440, a screen reader, the "needs input" and "failed" states, the finding drawer in both designs, the dashboard and other pages, and the end-to-end tests. Inter is shown as the system font in these screenshots. In proposal 2 the finished steps of the stage list look the same as the upcoming ones; only the current one is filled.</p>
+<p class="l">Two redesigns of the agency screens (Result, Connect sources, Diagnostic running), built as standalone pages so the layout is free of the current app. Same information, fictitious data from the test simulator. Reference only, nothing here is the product.</p>
+<nav><a href="#p1">1 · Board</a><a href="#p2">2 · Sky band &amp; tinted cards</a></nav>
+<section id="p1"><h2>1 · Board</h2><p class="d">Light working board: grouped sidebar, key figures as three tiles, a status band, fixes beside limits and actions, and "Needs you now" pinned beside the source cards.</p>
+<p class="d"><a href="p1/result.html">Open Result</a> · <a href="p1/sources.html">Open Connect sources</a> · <a href="p1/running.html">Open Diagnostic running</a> (live pages, click through the sidebar)</p>
+<figure><figcaption>Result</figcaption><img src="img/p1-result.png" alt="Proposal 1, Result" loading="lazy"></figure>
+<figure><figcaption>Connect sources</figcaption><img src="img/p1-sources.png" alt="Proposal 1, Connect sources" loading="lazy"></figure>
+<figure><figcaption>Diagnostic running</figcaption><img src="img/p1-running.png" alt="Proposal 1, Diagnostic running" loading="lazy"></figure>
+<figure><figcaption>Result on a phone (390 px)</figcaption><img src="img/p1-result-m.png" alt="Proposal 1, Result on a phone" loading="lazy" style="max-width:390px"></figure></section>
+<section id="p2"><h2>2 · Sky band &amp; tinted cards</h2><p class="d">Calm editorial page: a soft sky band holding the title, cream ground, a stats strip, and the three key figures as softly tinted cards.</p>
+<p class="d"><a href="p2/result.html">Open Result</a> · <a href="p2/sources.html">Open Connect sources</a> · <a href="p2/running.html">Open Diagnostic running</a> (live pages, click through the sidebar)</p>
+<figure><figcaption>Result</figcaption><img src="img/p2-result.png" alt="Proposal 2, Result" loading="lazy"></figure>
+<figure><figcaption>Connect sources</figcaption><img src="img/p2-sources.png" alt="Proposal 2, Connect sources" loading="lazy"></figure>
+<figure><figcaption>Diagnostic running</figcaption><img src="img/p2-running.png" alt="Proposal 2, Diagnostic running" loading="lazy"></figure>
+<figure><figcaption>Result on a phone (390 px)</figcaption><img src="img/p2-result-m.png" alt="Proposal 2, Result on a phone" loading="lazy" style="max-width:390px"></figure></section>
+<p class="n"><b>Checked.</b> In Chrome on a Mac, both proposals: no sideways scroll at 390 and 1440 px, a visible focus ring on every tab stop of the Result page, the finding drawer opens, closes with Escape and returns focus, text contrast pairs computed from the CSS are all at least 4.5:1, and there are no external requests. Where the data has no value (a status for operating cash, who owns a fix) nothing is invented.</p>
+<p class="n"><b>Not checked.</b> Other browsers, real phones and tablets, widths between 390 and 1440, a screen reader, 200% zoom, keyboard sweeps of the other two pages, and reduced motion. Faculty Glyphic and Inter are not loaded here: Georgia and the system font stand in. These are static mockups, not the real app. Some small texts (step notes, freeze-date explanation, carrier names) are placeholders written for the mockup.</p>
 </main></body></html>
