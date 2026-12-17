@@ -14,7 +14,7 @@ img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid #d8d
 .n{font-size:14px;color:#5b5750;max-width:48rem;margin:0 0 12px}.n b{color:#202020}
 </style></head><body><main>
 <h1>FCF Intelligence · 3 design proposals</h1>
-<p class="l">Same real app, same pages, same sidebar and same copy: only the visual theme changes. The themes are CSS only: no sidebar icons and the layout is unchanged. Screenshots of the app running with fictitious data from the local simulator. Reference only, nothing here is the product.</p>
+<p class="l">Same real app, same pages and same copy. Each proposal combines one visual theme with the same structural changes: outline icons in the side panel, labelled steps, a summary-first result with three snapshot cards, limits and one main next step, a collapsed full report, a summary-first Connect sources with a "needs you now" card, and a stage list while the diagnostic runs. Screenshots of the app running with fictitious data from the local simulator. Reference only, nothing here is the product.</p>
 <nav><a href="#p0">Current</a><a href="#p1">1 · Warm paper</a><a href="#p2">2 · Neutral precision</a><a href="#p3">3 · Green-led</a></nav>
 
 <section id="p0"><h2>Current app</h2><p class="d">Baseline, for comparison.</p>
@@ -24,19 +24,25 @@ img{width:100%;height:auto;display:block;border-radius:8px;border:1px solid #d8d
 <section id="p1"><h2>1 · Warm paper</h2><p class="d">Off-white paper tones with beige selection and banner, near-black text and a single deep green accent. Serif headlines, calm and editorial.</p>
 <div class="sw"><i style="background:#F7F5F0" title="#F7F5F0"></i><i style="background:#E8E1D2" title="#E8E1D2"></i><i style="background:#202020" title="#202020"></i><i style="background:#093600" title="#093600"></i></div>
 <figure><figcaption>Connect sources</figcaption><img src="img/b-sources.png" alt="Proposal 1, Connect sources" loading="lazy"></figure>
-<figure><figcaption>Result</figcaption><img src="img/b-result.png" alt="Proposal 1, Result" loading="lazy"></figure></section>
+<figure><figcaption>Result</figcaption><img src="img/b-result.png" alt="Proposal 1, Result" loading="lazy"></figure>
+<figure><figcaption>Result, full page: summary first, full report collapsed</figcaption><img src="img/b-result-full.png" alt="Proposal 1, Result full page" loading="lazy"></figure>
+<figure><figcaption>Diagnostic running</figcaption><img src="img/b-processing.png" alt="Proposal 1, Diagnostic running" loading="lazy"></figure></section>
 
 <section id="p2"><h2>2 · Neutral precision</h2><p class="d">Cool grey surfaces, white cards, tighter corners and a ruled, technical feel. Sans headings, monospace group labels, black buttons.</p>
 <div class="sw"><i style="background:#F7F7F7" title="#F7F7F7"></i><i style="background:#ECEDEF" title="#ECEDEF"></i><i style="background:#202020" title="#202020"></i><i style="background:#093600" title="#093600"></i></div>
 <figure><figcaption>Connect sources</figcaption><img src="img/c-sources.png" alt="Proposal 2, Connect sources" loading="lazy"></figure>
-<figure><figcaption>Result</figcaption><img src="img/c-result.png" alt="Proposal 2, Result" loading="lazy"></figure></section>
+<figure><figcaption>Result</figcaption><img src="img/c-result.png" alt="Proposal 2, Result" loading="lazy"></figure>
+<figure><figcaption>Result, full page: summary first, full report collapsed</figcaption><img src="img/c-result-full.png" alt="Proposal 2, Result full page" loading="lazy"></figure>
+<figure><figcaption>Diagnostic running</figcaption><img src="img/c-processing.png" alt="Proposal 2, Diagnostic running" loading="lazy"></figure></section>
 
 <section id="p3"><h2>3 · Green-led</h2><p class="d">Clean white page where the deep green carries the identity: green headings, green buttons, a green-topped result banner and soft sage selection.</p>
 <div class="sw"><i style="background:#FFFFFF" title="#FFFFFF"></i><i style="background:#E3EBDD" title="#E3EBDD"></i><i style="background:#093600" title="#093600"></i><i style="background:#3F7A2E" title="#3F7A2E"></i></div>
 <figure><figcaption>Connect sources</figcaption><img src="img/d-sources.png" alt="Proposal 3, Connect sources" loading="lazy"></figure>
-<figure><figcaption>Result</figcaption><img src="img/d-result.png" alt="Proposal 3, Result" loading="lazy"></figure></section>
+<figure><figcaption>Result</figcaption><img src="img/d-result.png" alt="Proposal 3, Result" loading="lazy"></figure>
+<figure><figcaption>Result, full page: summary first, full report collapsed</figcaption><img src="img/d-result-full.png" alt="Proposal 3, Result full page" loading="lazy"></figure>
+<figure><figcaption>Diagnostic running</figcaption><img src="img/d-processing.png" alt="Proposal 3, Diagnostic running" loading="lazy"></figure></section>
 
 <p class="n"><b>Fonts.</b> Headings use Faculty Glyphic, already bundled with the app. Body text is specified as Inter; the screenshots were taken on a Mac where Inter is not installed, so they show the system font as a stand-in.</p>
-<p class="n"><b>Checked.</b> In Chrome on a Mac, on the Connect sources and Result screens, in all three proposals: no sideways scrolling at 1440 and 390 pixels wide, and the mobile menu opens. Every tab stop shows a green focus ring, including the selected menu item and the skip link. Card, button and heading sizes match the table above. Text contrast passes 4.5 to 1 and button and field borders pass 3 to 1, except two spots: orange status text placed straight on the beige banner would reach only 4.17 to 1 (status badges keep their own light fill, so none sits there today), and the lighter green on the grey sidebar in proposal 2 is 4.44 to 1 (not used there today). <b>Fixed after the check:</b> the last sidebar item (Review list) was covered by the account block on a 900 pixel tall window in proposals 1 and 2, and a few status rows and chips in proposal 2 had square corners; both are corrected and the screenshots below were retaken.</p>
-<p class="n"><b>Not checked.</b> Other browsers, real phones and tablets, a screen reader, and the "diagnostic running" screen, which cannot be shown in this preview.</p>
+<p class="n"><b>Checked.</b> In Chrome on a Mac, on Connect sources, Result (eligible and not eligible), and Diagnostic running, in all three proposals: no sideways scrolling at 1440 and 390 pixels wide; every tab stop shows a visible focus ring, including the menu, step list, expandable rows and the finding drawer, and Escape returns focus; text contrast and control borders pass the required ratios for the new colour pairs; type checks and 127 existing tests pass. Figures are shown exactly as the simulator sends them. Where the data has no value (for example who owns a fix, or a comparison per figure) nothing is invented, so it is left out.</p>
+<p class="n"><b>Not checked.</b> Other browsers, real phones and tablets, a screen reader, the "needs input" and "failed" states of the running screen, the dashboard and the other pages, and the end-to-end tests. Inter is shown as the system font in these screenshots.</p>
 </main></body></html>
